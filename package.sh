@@ -15,6 +15,8 @@ sudo apt install proton-vpn-gnome-desktop
 
 #sudo apt remove peg-e swell-foop -y
 
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/mkasberg/ghostty-ubuntu/HEAD/install.sh)"
+
 mkdir -p ~/.themes
 
 mkdir -p ~/.local/share/sounds
