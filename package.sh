@@ -15,7 +15,7 @@ sudo apt install proton-vpn-gnome-desktop
 
 #sudo apt remove peg-e swell-foop -y
 
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/mkasberg/ghostty-ubuntu/HEAD/install.sh)"
+#/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/mkasberg/ghostty-ubuntu/HEAD/install.sh)"
 
 mkdir -p ~/.themes
 
@@ -25,7 +25,7 @@ mkdir -p ~/Pictures/Wallpapers
 
 mkdir -p ~/Pictures/avatars
 
-mkdir -p ~/.config/ghostty
+#mkdir -p ~/.config/ghostty
 
 git clone https://github.com/InscrutableOwl/theming.git ~/theming
 
@@ -43,7 +43,7 @@ cp -r ~/theming/walls/* ~/Pictures/Wallpapers
 
 cp -r ~/theming/avatars ~/Pictures/avatars
 
-cp -r ~/theming/ghostty/* ~/.config/ghostty
+#cp -r ~/theming/ghostty/* ~/.config/ghostty
 
 cp ~/theming/bash_aliases ~/.bash_aliases
 
