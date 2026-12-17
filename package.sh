@@ -46,7 +46,3 @@ cp -r ~/theming/avatars ~/Pictures/avatars
 cp -r ~/theming/ghostty/* ~/.config/ghostty
 
 cp ~/theming/bash_aliases ~/.bash_aliases
-
-sudo cp ~/theming/walls/mint-drac.png /usr/share/backgrounds
-
-sudo cp ~/theming/walls/mint-gruv.png /usr/share/backgrounds
