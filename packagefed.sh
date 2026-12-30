@@ -64,9 +64,9 @@ cp ~/theming/ghostty/config.ghostty ~/.config/ghostty
 
 #flatpak install flathub io.github.realmazharhussain.GdmSettings
 
-sudo dnf config-manager addrepo --from-repofile=https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
+#sudo dnf config-manager addrepo --from-repofile=https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
 
-sudo dnf install brave-browser
+#sudo dnf install brave-browser
 
 echo "if [ -f ~/.bash_aliases ]; then
     . ~/.bash_aliases
